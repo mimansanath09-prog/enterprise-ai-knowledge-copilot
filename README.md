@@ -57,3 +57,7 @@ enterprise-ai-knowledge-copilot/
 ├── .env
 ├── .gitignore
 └── README.md
+
+## 🌐 Live Demo
+
+🔗 [Open the Live App](https://enterprise-ai-knowledge-copilot-sv8krhe9yvqfuiixyskmj4.streamlit.app)
